@@ -1,0 +1,21 @@
+"""
+Print following pattern:-
+size = 5
+
+A
+BB
+CCC
+DDDD
+EEEEE
+"""
+
+
+def print_pattern(size):
+    for i in range(0, size):
+        for j in range(0, i+1):
+            print(chr(ord("A")+i), end="")
+        print()
+
+
+print_pattern(5)
+
