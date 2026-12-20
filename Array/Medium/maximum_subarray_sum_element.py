@@ -1,5 +1,5 @@
 """
-Given an array of size n, find element find the subarray with maximum sum
+Given an array of size n, find the subarray with maximum sum
 Example: [2, 3, 5, -2, 7, -4]
 Output: 15 (2, 3, 5, -2, 7)
 
